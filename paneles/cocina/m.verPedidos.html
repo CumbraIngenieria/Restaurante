@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/estilos.globales.css">
+    <link rel="stylesheet" href="../../css/estilo.paneles.css">
+    <link rel="stylesheet" href="../../css/estilos.cocina.css">
+    <title>Panel de la Cocina</title>
+</head>
+
+<body>
+    <nav class="plateral">
+        <button class="Menu-Opciones">
+            ☰
+        </button>
+
+        <div class="Popciones">
+            <label for="opciones">OPCIONES</label>
+            <button class="btnG" data-panel="ver-pedidos">Ver Pedidos</button>
+            <button class="btnG" data-panel="salir">Salir</button>
+        </div>
+    </nav>
+    <main class="contenido">
+
+        <h3>= = = = = COCINA = = = = =</h3>
+
+        <div class="cd-cocina">
+
+            <!-- TABLA 1: En espera -->
+            <div class="cd-seccion">
+                <h4 class="titulo espera"> En Espera</h4>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Mesa</th>
+                            <th>Mesero</th>
+                            <th>Platillos</th>
+                            <th>Hora</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Mesa 1</td>
+                            <td>Carlos López</td>
+                            <td>
+                                <ul class="lista">
+                                    <li>x1 Bruschettas italianas</li>
+                                    <li>x2 Fettuccine Alfredo</li>
+                                    <li>x2 Coca Cola</li>
+                                </ul>
+                            </td>
+                            <td>12:05</td>
+                            <td><button class="btnM">Iniciar</button></td>
+                        </tr>
+                        <tr>
+                            <td>Mesa 6</td>
+                            <td>Ana Flores</td>
+                            <td>
+                                <ul class="lista">
+                                    <li>x1 Sopa de tomate</li>
+                                    <li>x1 Lasagna de carne</li>
+                                    <li>x1 Jarra de maracuyá</li>
+                                </ul>
+                            </td>
+                            <td>12:10</td>
+                            <td><button class="btnM">Iniciar</button></td>
+                        </tr>
+                        <tr>
+                            <td>Mesa 3</td>
+                            <td>Luis Ramos</td>
+                            <td>
+                                <ul class="lista">
+                                    <li>x2 Ensalada César</li>
+                                    <li>x2 Agua mineral</li>
+                                </ul>
+                            </td>
+                            <td>12:18</td>
+                            <td><button class="btnM">Iniciar</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- TABLA 2: Cocinando -->
+            <div class="cd-seccion">
+                <h4 class="titulo cocinando"> Cocinando</h4>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Mesa</th>
+                            <th>Mesero</th>
+                            <th>Platillos</th>
+                            <th>Hora</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Mesa 2</td>
+                            <td>Carlos López</td>
+                            <td>
+                                <ul class="lista">
+                                    <li>x1 Pasta al pesto</li>
+                                    <li>x1 Ravioles de ricotta</li>
+                                    <li>x1 Jarrón de limonada</li>
+                                </ul>
+                            </td>
+                            <td>11:55</td>
+                            <td><button class="btnM">Listo</button></td>
+                        </tr>
+                        <tr>
+                            <td>Mesa 4</td>
+                            <td>Ana Flores</td>
+                            <td>
+                                <ul class="lista">
+                                    <li>x2 Spaghetti a la boloñesa</li>
+                                    <li>x1 Ensalada César</li>
+                                    <li>x2 Agua mineral</li>
+                                </ul>
+                            </td>
+                            <td>12:00</td>
+                            <td><button class="btnM">Listo</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="../../js/Global.js"></script>
+    <script src="../../js/panelEventHandlers.js"></script>
+</body>
+
+</html>

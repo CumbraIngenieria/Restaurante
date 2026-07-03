@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/estilos.globales.css">
+    <link rel="stylesheet" href="../../css/estilo.paneles.css">
+    <link rel="stylesheet" href="../../css/estilos.mesero.css">
+
+    <title>Panel del Mesero</title>
+</head>
+
+<body>
+
+
+
+    <nav class="plateral">
+        <button class="Menu-Opciones">
+            ☰
+        </button>
+        <div class="Popciones">
+            <label for="opciones">OPCIONES</label>
+            <button class="btnG" data-panel="crear-pedido">Crear Pedido</button>
+            <button class="btnG" data-panel="menu">Menu</button>
+            <button class="btnG" data-panel="cobro">Cobro</button>
+            <button class="btnG" data-panel="salir">Salir</button>
+        </div>
+    </nav>
+    <main class="contenido">
+        <h3>= = = = = COBRO = = = = =</h3>
+
+        <div class="cd-contenido">
+
+            <!-- mesas con pedidos pendientes -->
+            <div class="cd-mesas">
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Mesa</th>
+                            <th>Cliente</th>
+                            <th>Platillos</th>
+                            <th>Total</th>
+                            <th>Estado</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="seleccionada">
+                            <td>Mesa 2</td>
+                            <td>Ana García</td>
+                            <td>3</td>
+                            <td>s/35.00</td>
+                            <td>Listo</td>
+                            <td><button class="btnM">Ver</button></td>
+                        </tr>
+                        <tr>
+                            <td>Mesa 4</td>
+                            <td>Luis Torres</td>
+                            <td>5</td>
+                            <td>s/62.00</td>
+                            <td>Listo</td>
+                            <td><button class="btnM">Ver</button></td>
+                        </tr>
+                        <tr>
+                            <td>Mesa 1</td>
+                            <td>María Pérez</td>
+                            <td>2</td>
+                            <td>s/21.00</td>
+                            <td>Pendiente</td>
+                            <td><button class="btnM">Ver</button></td>
+                        </tr>
+                        <tr>
+                            <td>Mesa 6</td>
+                            <td>Carlos Ruiz</td>
+                            <td>4</td>
+                            <td>s/48.00</td>
+                            <td>Pendiente</td>
+                            <td><button class="btnM">Ver</button></td>
+                        </tr>
+                        <tr>
+                            <td>Mesa 3</td>
+                            <td>Rosa Mendoza</td>
+                            <td>6</td>
+                            <td>s/74.00</td>
+                            <td>Listo</td>
+                            <td><button class="btnM">Ver</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- detalle del cobro (Mesa 2 seleccionada) -->
+            <div class="cd-detalle">
+                <h4>Detalle del Cobro</h4>
+
+                <div class="detalle-info">
+                    <b>Mesa:</b> Mesa 2
+                    <b>Cliente:</b> Ana García
+                    <b>Mesero:</b> Carlos López
+                </div>
+
+                <div class="cd-items">
+                    <div class="cd-item">
+                        Ensalada César
+                        x1
+                        s/12.00
+                    </div>
+                    <div class="cd-item">
+                        Pasta al pesto
+                        x1
+                        s/10.00
+                    </div>
+                    <div class="cd-item">
+                        Jarra de maracuyá
+                        x1
+                        s/10.00
+                    </div>
+                    <div class="cd-item">
+                        Agua mineral
+                        x1
+                        s/5.00
+                    </div>
+                </div>
+
+                <div class="cd-total">
+                    Total:
+                    s/37.00
+                </div>
+
+                <div class="cd-pago">
+                    <label>Método de pago:</label>
+                    <select>
+                        <option selected>Efectivo</option>
+                        <option>Tarjeta</option>
+                        <option>Yape / Plin</option>
+                    </select>
+
+                    <label>Monto recibido:</label>
+                    <input type="number" value="50.00" />
+                </div>
+
+                <div class="cd-vuelto">Vuelto: s/13.00</div>
+
+                <div class="cd-btns">
+                    <button class="btnM">Confirmar Cobro</button>
+                    <button class="btnM">Cancelar</button>
+                </div>
+            </div>
+
+        </div>
+    </main >
+    <script src="../../js/Global.js"></script>
+</body>
+
+</html>

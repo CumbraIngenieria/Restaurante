@@ -1,0 +1,52 @@
+/* root Variables de color para el diseño global */
+:root {
+  --Cfondo: #edeec0;
+  --cu1: #433e0e;
+  --co2: #a7a284;
+  --btn: #7c9082;
+  --co3: #d0c88e;
+}
+/*Body Global o Base*/
+body {
+  background-color: var(--Cfondo);
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.btnG {
+  background-color: var(--btn);
+  color: var(--Cfondo);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  align-self: center;
+  margin: 5px 5px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  transition: transform 0.2s;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.btnG:hover {
+  background-color: #6b7a6b;
+  transform: scale(1.06);
+}
+
+.btnM {
+  background-color: var(--co3);
+  color: var(--cu1);
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.Ctexto {
+  width: 100%;
+  height: 25px;
+  font-size: 18px;
+  border-radius: 5px;
+  margin: 15px 0px;
+  font-family: "Times New Roman", Times, serif;
+}

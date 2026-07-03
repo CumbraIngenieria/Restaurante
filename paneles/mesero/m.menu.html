@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/estilos.globales.css">
+    <link rel="stylesheet" href="../../css/estilo.paneles.css">
+    <link rel="stylesheet" href="../../css/estilos.mesero.css">
+
+    <title>Panel del Mesero</title>
+</head>
+
+<body>
+
+
+
+    <nav class="plateral">
+        <button class="Menu-Opciones">
+            ☰
+        </button>
+        <div class="Popciones">
+            <label for="opciones">OPCIONES</label>
+            <button class="btnG" data-panel="crear-pedido">Crear Pedido</button>
+            <button class="btnG" data-panel="menu">Menu</button>
+            <button class="btnG" data-panel="cobro">Cobro</button>
+            <button class="btnG" data-panel="salir">Salir</button>
+        </div>
+    </nav>
+    <main class="contenido">
+        <!-- El menú se renderiza dinámicamente aquí -->
+
+        <script src="../../js/Global.js"></script>
+
+        <script type="module">
+            import { renderizarMenu } from '../../js/renderizados/renderMenu.js';
+
+            // Renderizar menú cuando carga la página
+            document.addEventListener('DOMContentLoaded', renderizarMenu);
+        </script>
+    </main>
+</body>
+
+</html>
